@@ -11,6 +11,14 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+
+# Build artifacts / coverage
+coverage
 
 # Editor directories and files
 .vscode/*
